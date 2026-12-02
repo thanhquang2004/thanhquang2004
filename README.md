@@ -63,36 +63,20 @@ repeatable, and systems that tell me what's wrong before users do.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thanhquang2004&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanhquang2004&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top langs"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhquang2004&theme=tokyonight" alt="stats"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thanhquang2004&theme=tokyonight" alt="top langs"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=thanhquang2004&theme=tokyonight&hide_border=true" alt="streak" height="170"/>
+<img height="170" src="https://streak-stats.demolab.com?user=thanhquang2004&theme=tokyonight&hide_border=true" alt="streak"/>
 
 </div>
-
-## 🚀 Featured projects
-
-<!-- TODO: replace with your public repos. Polaris is private, so no link. -->
-
-| Project | Description | Stack |
-|---|---|---|
-| 🧭 **Polaris** *(private)* | Personal growth app: Dockerized services, Caddy reverse proxy, GitHub Actions → GHCR delivery | `Go` `Docker` `Caddy` `GitHub Actions` `PostgreSQL` |
-| 📦 **TODO: repo name** | TODO: one-line description (e.g. reusable CI workflow, Ansible role, dotfiles) | `TODO` |
-| 📦 **TODO: repo name** | TODO: one-line description | `TODO` |
-
-<!-- Or pin repos automatically:
-<a href="https://github.com/thanhquang2004/TODO-repo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhquang2004&repo=TODO-repo&theme=tokyonight&hide_border=true"/>
-</a>
--->
 
 ## 📈 Contribution activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thanhquang2004&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/58a6ff/thanhquang2004" alt="contribution chart" width="100%"/>
 
 </div>
 
